@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-01T13:51:49.199Z",
+  "updated": "2026-12-02T14:48:29.150Z",
   "source": "eventbrite",
-  "total": 31,
+  "total": 32,
   "events": [
     {
       "id": "eb_2004826190103",
@@ -198,6 +198,24 @@
       "price": null,
       "currency": "MXN",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198128686%2F264359681189%2F1%2Foriginal.20261117-021820?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.478&fp-y=0.323&s=9cecd275de76e0de3b84449b0da78fb3",
+      "categoryId": "103",
+      "status": "live"
+    },
+    {
+      "id": "eb_2005739190913",
+      "source": "eventbrite",
+      "title": "ALEX LOZANO DUETOS",
+      "description": "Prepárate para una sesión de jazz con Alex Lozano y su propuesta de duetos con músicos influyentes de la escena del jazz mexicano",
+      "url": "https://www.eventbrite.com.mx/e/alex-lozano-duetos-tickets-2005739190913",
+      "date": "2027-01-10",
+      "time": "10:00",
+      "timezone": "America/Mexico_City",
+      "venue": "Cauz | Foro & Librería",
+      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
+      "isFree": false,
+      "price": null,
+      "currency": "MXN",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199037230%2F264359681189%2F1%2Foriginal.20261202-032400?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1024%2C512&s=379c554ad95f7fc03fedb8907d2c1f6a",
       "categoryId": "103",
       "status": "live"
     },
