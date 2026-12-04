@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-03T19:15:09.609Z",
+  "updated": "2026-12-04T12:36:11.681Z",
   "source": "eventbrite",
-  "total": 31,
+  "total": 30,
   "events": [
-    {
-      "id": "eb_2004924166152",
-      "source": "eventbrite",
-      "title": "GONZALO DEL VAL FLAMENCO QUARTET",
-      "description": "Prepárate para una noche llena de pasión y ritmo con el flamenco único de Gonzalo del Val y su cuarteto.",
-      "url": "https://www.eventbrite.com.mx/e/gonzalo-del-val-flamenco-quartet-tickets-2004924166152",
-      "date": "2026-12-03",
-      "time": "20:00",
-      "timezone": "America/Mexico_City",
-      "venue": "Cauz | Foro & Librería",
-      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
-      "isFree": false,
-      "price": null,
-      "currency": "MXN",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198119104%2F264359681189%2F1%2Foriginal.20261116-232449?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.521&fp-y=0.156&s=efbfb89eee46c6dd22b035ddbc094d11",
-      "categoryId": "103",
-      "status": "live"
-    },
     {
       "id": "eb_2004566443193",
       "source": "eventbrite",
@@ -218,24 +200,6 @@
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198351607%2F264359681189%2F1%2Foriginal.20261119-211032?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=50cb06d6fe4f65fc4b221974f24db2e4",
       "categoryId": "101",
       "status": "live"
-    },
-    {
-      "id": "eb_2002606395638",
-      "source": "eventbrite",
-      "title": "ARATH HERCE: aniversario de \"Musas en Mi\" (2do concierto)",
-      "description": "Vamos a celebrar el aniversario de Musas en Mi con buena música y vibra increíble, ¡no te lo pierdas!",
-      "url": "https://www.eventbrite.com.mx/e/arath-herce-aniversario-de-musas-en-mi-2do-concierto-tickets-2002606395638",
-      "date": "2026-11-03",
-      "time": "20:00",
-      "timezone": "America/Mexico_City",
-      "venue": "Cauz | Foro & Librería",
-      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
-      "isFree": false,
-      "price": null,
-      "currency": "MXN",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194694902%2F264359681189%2F1%2Foriginal.20260930-042342?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.418&fp-y=0.226&s=85b1d6f26d3be2440a80b7030c099e2a",
-      "categoryId": "103",
-      "status": "completed"
     },
     {
       "id": "eb_2003247815141",
@@ -558,6 +522,24 @@
       "price": null,
       "currency": "MXN",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197940704%2F264359681189%2F1%2Foriginal.20261113-192947?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6e5bddceaf9d085374ef79262b305a34",
+      "categoryId": "103",
+      "status": "completed"
+    },
+    {
+      "id": "eb_2004924166152",
+      "source": "eventbrite",
+      "title": "GONZALO DEL VAL FLAMENCO QUARTET",
+      "description": "Prepárate para una noche llena de pasión y ritmo con el flamenco único de Gonzalo del Val y su cuarteto.",
+      "url": "https://www.eventbrite.com.mx/e/gonzalo-del-val-flamenco-quartet-tickets-2004924166152",
+      "date": "2026-12-03",
+      "time": "20:00",
+      "timezone": "America/Mexico_City",
+      "venue": "Cauz | Foro & Librería",
+      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
+      "isFree": false,
+      "price": null,
+      "currency": "MXN",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198119104%2F264359681189%2F1%2Foriginal.20261116-232449?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.521&fp-y=0.156&s=efbfb89eee46c6dd22b035ddbc094d11",
       "categoryId": "103",
       "status": "completed"
     }
