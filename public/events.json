@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-04T12:36:11.681Z",
+  "updated": "2026-12-05T00:31:49.873Z",
   "source": "eventbrite",
-  "total": 30,
+  "total": 29,
   "events": [
     {
       "id": "eb_2004566443193",
@@ -96,9 +96,9 @@
     {
       "id": "eb_2005485187181",
       "source": "eventbrite",
-      "title": "ALONSO BLANCO: Presentación del álbum “Momentum”",
+      "title": "ALONSO BLANCO: Presentación del EP “Momentum”",
       "description": "Ven a descubrir las nuevas propuestas del jazz mexicano que Alonso Blanco trae con su último álbum Momentum.",
-      "url": "https://www.eventbrite.com.mx/e/alonso-blanco-presentacion-del-album-momentum-tickets-2005485187181",
+      "url": "https://www.eventbrite.com.mx/e/alonso-blanco-presentacion-del-ep-momentum-tickets-2005485187181",
       "date": "2026-12-12",
       "time": "20:00",
       "timezone": "America/Mexico_City",
@@ -200,24 +200,6 @@
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198351607%2F264359681189%2F1%2Foriginal.20261119-211032?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=50cb06d6fe4f65fc4b221974f24db2e4",
       "categoryId": "101",
       "status": "live"
-    },
-    {
-      "id": "eb_2003247815141",
-      "source": "eventbrite",
-      "title": "SIMÓN MOULLIER",
-      "description": "CAUZ, en colaboración con JAZZ AL SUR, presenta a Simón Moullier, vibrafonista, compositor",
-      "url": "https://www.eventbrite.com.mx/e/simon-moullier-tickets-2003247815141",
-      "date": "2026-11-04",
-      "time": "19:00",
-      "timezone": "America/Mexico_City",
-      "venue": "Cauz | Foro & Librería",
-      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
-      "isFree": false,
-      "price": null,
-      "currency": "MXN",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195528119%2F264359681189%2F1%2Foriginal.20261010-223747?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.476&fp-y=0.272&s=0f0257e30baf870e7feda850552fd527",
-      "categoryId": "103",
-      "status": "completed"
     },
     {
       "id": "eb_2003167821879",
