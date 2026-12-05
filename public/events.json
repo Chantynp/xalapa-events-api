@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-05T00:31:49.873Z",
+  "updated": "2026-12-05T15:04:59.444Z",
   "source": "eventbrite",
   "total": 29,
   "events": [
-    {
-      "id": "eb_2004566443193",
-      "source": "eventbrite",
-      "title": "MACUILES: La Quema",
-      "description": "Prepárate para vivir una experiencia intensa y llena de fuego con MACUILES: La Quema, ¡no te lo pierdas!",
-      "url": "https://www.eventbrite.com.mx/e/macuiles-la-quema-tickets-2004566443193",
-      "date": "2026-12-04",
-      "time": "20:00",
-      "timezone": "America/Mexico_City",
-      "venue": "Cauz | Foro & Librería",
-      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
-      "isFree": false,
-      "price": null,
-      "currency": "MXN",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197563714%2F264359681189%2F1%2Foriginal.20261109-025740?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.483&fp-y=0.113&s=deb733e60ef6e54385c183e85df83ed0",
-      "categoryId": "103",
-      "status": "live"
-    },
     {
       "id": "eb_2004685482242",
       "source": "eventbrite",
@@ -522,6 +504,24 @@
       "price": null,
       "currency": "MXN",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198119104%2F264359681189%2F1%2Foriginal.20261116-232449?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.521&fp-y=0.156&s=efbfb89eee46c6dd22b035ddbc094d11",
+      "categoryId": "103",
+      "status": "completed"
+    },
+    {
+      "id": "eb_2004566443193",
+      "source": "eventbrite",
+      "title": "MACUILES: La Quema",
+      "description": "Prepárate para vivir una experiencia intensa y llena de fuego con MACUILES: La Quema, ¡no te lo pierdas!",
+      "url": "https://www.eventbrite.com.mx/e/macuiles-la-quema-tickets-2004566443193",
+      "date": "2026-12-04",
+      "time": "20:00",
+      "timezone": "America/Mexico_City",
+      "venue": "Cauz | Foro & Librería",
+      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
+      "isFree": false,
+      "price": null,
+      "currency": "MXN",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197563714%2F264359681189%2F1%2Foriginal.20261109-025740?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.483&fp-y=0.113&s=deb733e60ef6e54385c183e85df83ed0",
       "categoryId": "103",
       "status": "completed"
     }
