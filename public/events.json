@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-05T15:04:59.444Z",
+  "updated": "2026-12-05T23:44:46.989Z",
   "source": "eventbrite",
-  "total": 29,
+  "total": 28,
   "events": [
     {
       "id": "eb_2004685482242",
@@ -182,24 +182,6 @@
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198351607%2F264359681189%2F1%2Foriginal.20261119-211032?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=50cb06d6fe4f65fc4b221974f24db2e4",
       "categoryId": "101",
       "status": "live"
-    },
-    {
-      "id": "eb_2003167821879",
-      "source": "eventbrite",
-      "title": "OLGA CERPA Y MESTISAY: Desde Islas Canarias",
-      "description": "En su gira mexicana 2026, Olga Cerpa y Mestisay traen su nueva producción discográfica La costa de los cantares.",
-      "url": "https://www.eventbrite.com.mx/e/olga-cerpa-y-mestisay-desde-islas-canarias-tickets-2003167821879",
-      "date": "2026-11-05",
-      "time": "20:00",
-      "timezone": "America/Mexico_City",
-      "venue": "Cauz | Foro & Librería",
-      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
-      "isFree": false,
-      "price": null,
-      "currency": "MXN",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195394214%2F264359681189%2F1%2Foriginal.20261008-185750?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.714&fp-y=0.358&s=682c14d78457b45e103d704aaf66880d",
-      "categoryId": "103",
-      "status": "completed"
     },
     {
       "id": "eb_2003431925821",
