@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T05:28:20.053Z",
+  "updated": "2026-12-06T15:05:03.496Z",
   "source": "eventbrite",
   "total": 28,
   "events": [
@@ -164,24 +164,6 @@
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198351607%2F264359681189%2F1%2Foriginal.20261119-211032?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=50cb06d6fe4f65fc4b221974f24db2e4",
       "categoryId": "101",
       "status": "live"
-    },
-    {
-      "id": "eb_2004685482242",
-      "source": "eventbrite",
-      "title": "AEROFÓN: Ecos inéditos con Sam Bae + full band",
-      "description": "Prepárate para una noche única con sonidos frescos y la energía de Aerofón",
-      "url": "https://www.eventbrite.com.mx/e/aerofon-ecos-ineditos-con-sam-bae-full-band-tickets-2004685482242",
-      "date": "2026-12-05",
-      "time": "20:00",
-      "timezone": "America/Mexico_City",
-      "venue": "Cauz | Foro & Librería",
-      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
-      "isFree": false,
-      "price": null,
-      "currency": "MXN",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197725571%2F264359681189%2F1%2Foriginal.20261110-223845?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=52981f511657f5681ed7e93e8a8637fe",
-      "categoryId": "103",
-      "status": "started"
     },
     {
       "id": "eb_2003431925821",
@@ -504,6 +486,24 @@
       "price": null,
       "currency": "MXN",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197563714%2F264359681189%2F1%2Foriginal.20261109-025740?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.483&fp-y=0.113&s=deb733e60ef6e54385c183e85df83ed0",
+      "categoryId": "103",
+      "status": "completed"
+    },
+    {
+      "id": "eb_2004685482242",
+      "source": "eventbrite",
+      "title": "AEROFÓN: Ecos inéditos con Sam Bae + full band",
+      "description": "Prepárate para una noche única con sonidos frescos y la energía de Aerofón",
+      "url": "https://www.eventbrite.com.mx/e/aerofon-ecos-ineditos-con-sam-bae-full-band-tickets-2004685482242",
+      "date": "2026-12-05",
+      "time": "20:00",
+      "timezone": "America/Mexico_City",
+      "venue": "Cauz | Foro & Librería",
+      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
+      "isFree": false,
+      "price": null,
+      "currency": "MXN",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197725571%2F264359681189%2F1%2Foriginal.20261110-223845?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=52981f511657f5681ed7e93e8a8637fe",
       "categoryId": "103",
       "status": "completed"
     }
