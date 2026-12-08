@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-08T09:31:36.794Z",
+  "updated": "2026-12-08T22:57:55.997Z",
   "source": "eventbrite",
-  "total": 26,
+  "total": 25,
   "events": [
     {
       "id": "eb_2004566675889",
@@ -112,6 +112,24 @@
       "status": "live"
     },
     {
+      "id": "eb_2005739190913",
+      "source": "eventbrite",
+      "title": "ALEX LOZANO DUETOS",
+      "description": "Prepárate para una sesión de jazz con Alex Lozano y su propuesta de duetos con músicos influyentes de la escena del jazz mexicano",
+      "url": "https://www.eventbrite.com.mx/e/alex-lozano-duetos-tickets-2005739190913",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "timezone": "America/Mexico_City",
+      "venue": "Cauz | Foro & Librería",
+      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
+      "isFree": false,
+      "price": null,
+      "currency": "MXN",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199037230%2F264359681189%2F1%2Foriginal.20261202-032400?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1024%2C512&s=379c554ad95f7fc03fedb8907d2c1f6a",
+      "categoryId": "103",
+      "status": "live"
+    },
+    {
       "id": "eb_2004931196179",
       "source": "eventbrite",
       "title": "VÍCTOR DÍAZ: Concierto íntimo",
@@ -126,24 +144,6 @@
       "price": null,
       "currency": "MXN",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198128686%2F264359681189%2F1%2Foriginal.20261117-021820?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.478&fp-y=0.323&s=9cecd275de76e0de3b84449b0da78fb3",
-      "categoryId": "103",
-      "status": "live"
-    },
-    {
-      "id": "eb_2005739190913",
-      "source": "eventbrite",
-      "title": "ALEX LOZANO DUETOS",
-      "description": "Prepárate para una sesión de jazz con Alex Lozano y su propuesta de duetos con músicos influyentes de la escena del jazz mexicano",
-      "url": "https://www.eventbrite.com.mx/e/alex-lozano-duetos-tickets-2005739190913",
-      "date": "2027-01-10",
-      "time": "10:00",
-      "timezone": "America/Mexico_City",
-      "venue": "Cauz | Foro & Librería",
-      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
-      "isFree": false,
-      "price": null,
-      "currency": "MXN",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199037230%2F264359681189%2F1%2Foriginal.20261202-032400?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1024%2C512&s=379c554ad95f7fc03fedb8907d2c1f6a",
       "categoryId": "103",
       "status": "live"
     },
@@ -164,24 +164,6 @@
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198351607%2F264359681189%2F1%2Foriginal.20261119-211032?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=50cb06d6fe4f65fc4b221974f24db2e4",
       "categoryId": "101",
       "status": "live"
-    },
-    {
-      "id": "eb_2003736061499",
-      "source": "eventbrite",
-      "title": "MARIA GRAND & ALAN VILLANUEVA",
-      "description": "Por primera vez en México, desde Nueva York: María, saxofonista, compositora y vocalista , ha sido elogiada por The New York Times.",
-      "url": "https://www.eventbrite.com.mx/e/maria-grand-alan-villanueva-tickets-2003736061499",
-      "date": "2026-11-08",
-      "time": "16:00",
-      "timezone": "America/Mexico_City",
-      "venue": "Cauz | Foro & Librería",
-      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
-      "isFree": false,
-      "price": null,
-      "currency": "MXN",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196301197%2F264359681189%2F1%2Foriginal.20261021-182226?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.412&fp-y=0.177&s=d4cffd4d8113a9941359a6e8149458ba",
-      "categoryId": "103",
-      "status": "completed"
     },
     {
       "id": "eb_2003171126764",
