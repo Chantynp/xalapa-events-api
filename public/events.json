@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-10T02:12:45.786Z",
+  "updated": "2026-12-10T21:51:39.132Z",
   "source": "eventbrite",
   "total": 25,
   "events": [
-    {
-      "id": "eb_2004566675889",
-      "source": "eventbrite",
-      "title": "KOYEL BASU: De Bengala a Veracruz: entre dos mundos",
-      "description": "Descubre la conexión cultural que une Bengala y Veracruz en un concierto que te llevará de un mundo a otro.",
-      "url": "https://www.eventbrite.com.mx/e/koyel-basu-de-bengala-a-veracruz-entre-dos-mundos-tickets-2004566675889",
-      "date": "2026-12-09",
-      "time": "19:00",
-      "timezone": "America/Mexico_City",
-      "venue": "Cauz | Foro & Librería",
-      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
-      "isFree": false,
-      "price": null,
-      "currency": "MXN",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197640433%2F264359681189%2F1%2Foriginal.20261109-235023?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=501dbbcebdff573c965df6438d4dd739",
-      "categoryId": "103",
-      "status": "live"
-    },
     {
       "id": "eb_2005062932205",
       "source": "eventbrite",
@@ -450,6 +432,24 @@
       "price": null,
       "currency": "MXN",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197725571%2F264359681189%2F1%2Foriginal.20261110-223845?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=52981f511657f5681ed7e93e8a8637fe",
+      "categoryId": "103",
+      "status": "completed"
+    },
+    {
+      "id": "eb_2004566675889",
+      "source": "eventbrite",
+      "title": "KOYEL BASU: De Bengala a Veracruz: entre dos mundos",
+      "description": "Descubre la conexión cultural que une Bengala y Veracruz en un concierto que te llevará de un mundo a otro.",
+      "url": "https://www.eventbrite.com.mx/e/koyel-basu-de-bengala-a-veracruz-entre-dos-mundos-tickets-2004566675889",
+      "date": "2026-12-09",
+      "time": "19:00",
+      "timezone": "America/Mexico_City",
+      "venue": "Cauz | Foro & Librería",
+      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
+      "isFree": false,
+      "price": null,
+      "currency": "MXN",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197640433%2F264359681189%2F1%2Foriginal.20261109-235023?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=501dbbcebdff573c965df6438d4dd739",
       "categoryId": "103",
       "status": "completed"
     }
