@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-11T13:19:27.991Z",
+  "updated": "2026-12-12T09:05:37.640Z",
   "source": "eventbrite",
-  "total": 26,
+  "total": 24,
   "events": [
-    {
-      "id": "eb_2004691230435",
-      "source": "eventbrite",
-      "title": "JULIÁN MARABOTO TRÍO: Gira \"Triángulo Amoroso\" México 2026",
-      "description": "Prepárate para una noche única con Julián Maraboto Trío y su gira Triángulo Amoroso que te va a encantar.",
-      "url": "https://www.eventbrite.com.mx/e/julian-maraboto-trio-gira-triangulo-amoroso-mexico-2026-tickets-2004691230435",
-      "date": "2026-12-11",
-      "time": "20:00",
-      "timezone": "America/Mexico_City",
-      "venue": "Cauz | Foro & Librería",
-      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
-      "isFree": false,
-      "price": null,
-      "currency": "MXN",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197736323%2F264359681189%2F1%2Foriginal.20261111-015603?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=defee25bf07e4f40e3dc3875dbd695a7",
-      "categoryId": "103",
-      "status": "live"
-    },
     {
       "id": "eb_2005485187181",
       "source": "eventbrite",
@@ -146,24 +128,6 @@
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198351607%2F264359681189%2F1%2Foriginal.20261119-211032?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=50cb06d6fe4f65fc4b221974f24db2e4",
       "categoryId": "101",
       "status": "live"
-    },
-    {
-      "id": "eb_2003171126764",
-      "source": "eventbrite",
-      "title": "IK' BALAM: Música para quinteto",
-      "description": "Ik'Balam es músico, compositor y arreglista. Es el primero en estudiar en México un programa académico de jazz con el requinto jarocho.",
-      "url": "https://www.eventbrite.com.mx/e/ik-balam-musica-para-quinteto-tickets-2003171126764",
-      "date": "2026-11-11",
-      "time": "19:00",
-      "timezone": "America/Mexico_City",
-      "venue": "Cauz | Foro & Librería",
-      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
-      "isFree": false,
-      "price": null,
-      "currency": "MXN",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195399770%2F264359681189%2F1%2Foriginal.20261008-200145?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.819&fp-y=0.298&s=c9d8fa36f422c110c816bfeb48d6aaed",
-      "categoryId": "103",
-      "status": "completed"
     },
     {
       "id": "eb_2003322234732",
