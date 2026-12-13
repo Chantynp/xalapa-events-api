@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T09:05:37.640Z",
+  "updated": "2026-12-13T03:46:44.702Z",
   "source": "eventbrite",
   "total": 24,
   "events": [
@@ -128,24 +128,6 @@
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198351607%2F264359681189%2F1%2Foriginal.20261119-211032?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=50cb06d6fe4f65fc4b221974f24db2e4",
       "categoryId": "101",
       "status": "live"
-    },
-    {
-      "id": "eb_2003322234732",
-      "source": "eventbrite",
-      "title": "ANAPAU REYES + CRISTÓBAL CORTÉS GROUP: Noche de jazz entre amigos",
-      "description": "La pasión por la música y el género del jazz es lo que ha llevado a cada uno de los integrantes foráneos a encontrarse en Xalapa.",
-      "url": "https://www.eventbrite.com.mx/e/anapau-reyes-cristobal-cortes-group-noche-de-jazz-entre-amigos-tickets-2003322234732",
-      "date": "2026-11-12",
-      "time": "20:00",
-      "timezone": "America/Mexico_City",
-      "venue": "Cauz | Foro & Librería",
-      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
-      "isFree": false,
-      "price": null,
-      "currency": "MXN",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195652836%2F264359681189%2F1%2Foriginal.20261013-002036?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.573&fp-y=0.487&s=a9c1310b3816ed24ed2569fe7130a392",
-      "categoryId": "103",
-      "status": "completed"
     },
     {
       "id": "eb_2003732505864",
@@ -432,6 +414,24 @@
       "price": null,
       "currency": "MXN",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198572073%2F264359681189%2F1%2Foriginal.20261123-231334?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5ea81d44788828d712eb73671007b74c",
+      "categoryId": "103",
+      "status": "completed"
+    },
+    {
+      "id": "eb_2004691230435",
+      "source": "eventbrite",
+      "title": "JULIÁN MARABOTO TRÍO: Gira \"Triángulo Amoroso\" México 2026",
+      "description": "Prepárate para una noche única con Julián Maraboto Trío y su gira Triángulo Amoroso que te va a encantar.",
+      "url": "https://www.eventbrite.com.mx/e/julian-maraboto-trio-gira-triangulo-amoroso-mexico-2026-tickets-2004691230435",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "timezone": "America/Mexico_City",
+      "venue": "Cauz | Foro & Librería",
+      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
+      "isFree": false,
+      "price": null,
+      "currency": "MXN",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197736323%2F264359681189%2F1%2Foriginal.20261111-015603?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=defee25bf07e4f40e3dc3875dbd695a7",
       "categoryId": "103",
       "status": "completed"
     }
