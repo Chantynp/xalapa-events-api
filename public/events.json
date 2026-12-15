@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-14T12:03:18.657Z",
+  "updated": "2026-12-15T13:38:28.002Z",
   "source": "eventbrite",
-  "total": 23,
+  "total": 22,
   "events": [
     {
       "id": "eb_2004993040156",
@@ -110,24 +110,6 @@
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198351607%2F264359681189%2F1%2Foriginal.20261119-211032?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=50cb06d6fe4f65fc4b221974f24db2e4",
       "categoryId": "101",
       "status": "live"
-    },
-    {
-      "id": "eb_2003320514587",
-      "source": "eventbrite",
-      "title": "ESCARTEEN SISTERS: PEDRA I PLOMA - MÉXICO TOUR",
-      "description": "Ganadoras del primer lugar en los “PREMIS BARCELONA DE LA MÚSICA ACÚSTICA” (2018)\nFueron finalistas en el CONCURSO JAZZ ALGHERO (2019)",
-      "url": "https://www.eventbrite.com.mx/e/escarteen-sisters-pedra-i-ploma-mexico-tour-tickets-2003320514587",
-      "date": "2026-11-14",
-      "time": "20:00",
-      "timezone": "America/Mexico_City",
-      "venue": "Cauz | Foro & Librería",
-      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
-      "isFree": false,
-      "price": null,
-      "currency": "MXN",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195649730%2F264359681189%2F1%2Foriginal.20261012-232732?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.653&fp-y=0.441&s=842a0f9ee75664d8e2ad7d6ceec64691",
-      "categoryId": "103",
-      "status": "completed"
     },
     {
       "id": "eb_2003556344962",
