@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-18T03:41:45.992Z",
+  "updated": "2026-12-18T11:53:49.693Z",
   "source": "eventbrite",
-  "total": 22,
+  "total": 21,
   "events": [
-    {
-      "id": "eb_2005063656371",
-      "source": "eventbrite",
-      "title": "PROYECTO OCEÁNICO: La parentela del danzón",
-      "description": "Ven a disfrutar del danzón y otros géneros caribeños al estilo del PROYECTO OCEÁNICO",
-      "url": "https://www.eventbrite.com.mx/e/proyecto-oceanico-la-parentela-del-danzon-tickets-2005063656371",
-      "date": "2026-12-17",
-      "time": "20:00",
-      "timezone": "America/Mexico_City",
-      "venue": "Cauz | Foro & Librería",
-      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
-      "isFree": false,
-      "price": null,
-      "currency": "MXN",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198292290%2F264359681189%2F1%2Foriginal.20261119-020652?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.511&fp-y=0.95&s=9c928a91cda993493d58aeb917c20790",
-      "categoryId": "103",
-      "status": "live"
-    },
     {
       "id": "eb_2005739190913",
       "source": "eventbrite",
