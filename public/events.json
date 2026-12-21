@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-21T03:42:00.387Z",
+  "updated": "2026-12-21T14:01:22.617Z",
   "source": "eventbrite",
-  "total": 19,
+  "total": 20,
   "events": [
     {
       "id": "eb_2006478097001",
@@ -18,6 +18,24 @@
       "price": null,
       "currency": "MXN",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199603758%2F264359681189%2F1%2Foriginal.20261211-064936?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8a9ff19b0290c74c17ebe61a111e7fb8",
+      "categoryId": "103",
+      "status": "live"
+    },
+    {
+      "id": "eb_2007552568775",
+      "source": "eventbrite",
+      "title": "DIEGO CERROBLANCO: Música para el guitarrón moderno",
+      "description": "Prepárate para una exploración del guitarrón en un formato distinto con Diego Cerroblanco en vivo.",
+      "url": "https://www.eventbrite.com.mx/e/diego-cerroblanco-musica-para-el-guitarron-moderno-tickets-2007552568775",
+      "date": "2027-01-15",
+      "time": "20:00",
+      "timezone": "America/Mexico_City",
+      "venue": "Cauz | Foro & Librería",
+      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
+      "isFree": false,
+      "price": null,
+      "currency": "MXN",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200195267%2F264359681189%2F1%2Foriginal.20261221-081813?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a44e025f430182c0920ee48212c1835d",
       "categoryId": "103",
       "status": "live"
     },
