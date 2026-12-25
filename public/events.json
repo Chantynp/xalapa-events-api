@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-25T12:57:34.558Z",
+  "updated": "2026-12-25T22:23:52.835Z",
   "source": "eventbrite",
-  "total": 25,
+  "total": 24,
   "events": [
     {
       "id": "eb_2006478097001",
@@ -164,24 +164,6 @@
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198351607%2F264359681189%2F1%2Foriginal.20261119-211032?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=50cb06d6fe4f65fc4b221974f24db2e4",
       "categoryId": "101",
       "status": "live"
-    },
-    {
-      "id": "eb_2003639859757",
-      "source": "eventbrite",
-      "title": "YAYO GONZALEZ: Canciones desnudas a guitarra y voz",
-      "description": "Prepárate para una noche íntima donde Yayo Gonzalez te lleva directo al corazón",
-      "url": "https://www.eventbrite.com.mx/e/yayo-gonzalez-canciones-desnudas-a-guitarra-y-voz-tickets-2003639859757",
-      "date": "2026-11-25",
-      "time": "19:00",
-      "timezone": "America/Mexico_City",
-      "venue": "Cauz | Foro & Librería",
-      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
-      "isFree": false,
-      "price": null,
-      "currency": "MXN",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196150625%2F264359681189%2F1%2Foriginal.20261020-010719?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.372&fp-y=0.204&s=73cf2a78e5924bed13d42b03be72658b",
-      "categoryId": "103",
-      "status": "completed"
     },
     {
       "id": "eb_2003588958510",
