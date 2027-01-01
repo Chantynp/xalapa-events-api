@@ -1,7 +1,7 @@
 {
-  "updated": "2027-01-01T14:24:05.861Z",
+  "updated": "2027-01-01T23:10:11.468Z",
   "source": "eventbrite",
-  "total": 21,
+  "total": 20,
   "events": [
     {
       "id": "eb_2007552568775",
@@ -146,24 +146,6 @@
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198351607%2F264359681189%2F1%2Foriginal.20261119-211032?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=50cb06d6fe4f65fc4b221974f24db2e4",
       "categoryId": "101",
       "status": "live"
-    },
-    {
-      "id": "eb_2004826190103",
-      "source": "eventbrite",
-      "title": "MIKI YAMANAKA TRÍO FT. JIMMY MACBRIDE",
-      "description": "Prepárate para disfrutar de un concierto único de  jazz con el Miki Yamanaka Trio y el increíble Jimmy MacBride a la batería.",
-      "url": "https://www.eventbrite.com.mx/e/miki-yamanaka-trio-ft-jimmy-macbride-tickets-2004826190103",
-      "date": "2026-12-02",
-      "time": "19:00",
-      "timezone": "America/Mexico_City",
-      "venue": "Cauz | Foro & Librería",
-      "venueAddress": "1 José María Morelos, Xalapa-Enríquez, VER 91000",
-      "isFree": false,
-      "price": null,
-      "currency": "MXN",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197940704%2F264359681189%2F1%2Foriginal.20261113-192947?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6e5bddceaf9d085374ef79262b305a34",
-      "categoryId": "103",
-      "status": "completed"
     },
     {
       "id": "eb_2004924166152",
